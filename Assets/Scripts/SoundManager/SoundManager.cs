@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 public class SoundManager : MonoBehaviour
 {
@@ -76,6 +77,33 @@ public class SoundManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         CreateBgmSource();
+    }
+
+    private void OnEnable()
+    {
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+
+    private void OnDisable()
+    {
+        SceneManager.sceneLoaded -= OnSceneLoaded;
+    }
+
+    // This object survives scene loads, so a level left through Pause -> Pilih Level kept its
+    // BGM paused here, and the next screen that calls ResumeBgm (Halaman Belajar uses
+    // QuestionMarkManager) played the stage music again. Every scene starts silent; levels and
+    // Endless start their own BGM afterwards (sceneLoaded runs before their Start).
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (Instance != this || mode != LoadSceneMode.Single) return;
+
+        ResetForNewGame();
+
+        foreach (AudioSource src in GetComponentsInChildren<AudioSource>(true))
+        {
+            if (src != bgmSource && src.gameObject != gameObject)
+                Destroy(src.gameObject);
+        }
     }
 
     private void CreateBgmSource()

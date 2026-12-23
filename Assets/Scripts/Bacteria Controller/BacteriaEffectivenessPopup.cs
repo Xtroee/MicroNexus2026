@@ -3,7 +3,14 @@ using TMPro;
 
 public static class BacteriaEffectivenessPopup
 {
-    private const int EffectiveThreshold = 20;
+    // Four labels that follow the plus scale of the reference material
+    // (damage = plus signs x 4, bacteria HP = 20):
+    //   0        -> Immune          (-)
+    //   4 - 8    -> Less Effective  (+, ++)
+    //   12 - 16  -> Effective       (+++, ++++)
+    //   20       -> Very Effective  (+++++, one hit kills)
+    private const int EffectiveThreshold = 12;
+    private const int VeryEffectiveThreshold = 20;
 
     public static void Show(Vector3 worldPosition, int damage)
     {
@@ -20,10 +27,15 @@ public static class BacteriaEffectivenessPopup
             label = "Less Effective";
             color = new Color(1f, 0.85f, 0.3f);
         }
-        else
+        else if (damage < VeryEffectiveThreshold)
         {
             label = "Effective";
-            color = new Color(0.45f, 0.95f, 0.45f);
+            color = new Color(0.6f, 0.95f, 0.45f);
+        }
+        else
+        {
+            label = "Very Effective";
+            color = new Color(0.3f, 0.95f, 0.75f);
         }
 
         GameObject go = BacteriaLabelFactory.Create("EffectivenessPopup", label, color, 2.2f, out TextMeshPro tmp, out SpriteRenderer background);

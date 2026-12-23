@@ -30011,7 +30011,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.05, g: 0.07, b: 0.18, a: 0.97}
+  m_Color: {r: 0.05, g: 0.07, b: 0.18, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -38148,7 +38148,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   bacteriaPrefabs:
-  - {fileID: 8709541256312501482, guid: 2f2f040ab11cf3a47b61b447552cc0aa, type: 3}
+  - {fileID: 8709541256312501482, guid: 0e0f40d3f85277549b20960a4ff03a47, type: 3}
   - {fileID: 254277185198658771, guid: 542471686845271489c8b569fc9acdfa, type: 3}
   spawnPoints:
   - {fileID: 1411708659}

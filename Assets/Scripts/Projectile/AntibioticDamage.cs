@@ -23,7 +23,7 @@ public static class AntibioticDamage
         /* Cefixime       */ new[] {  4, 12,  0,  0, 12,  0,  0 },
         /* Vancomisin     */ new[] {  0,  0,  0,  0, 20,  0,  0 },
         /* Azitromisin    */ new[] {  4,  8,  0,  4, 12,  0, 16 },
-        /* Ciprofloxacin  */ new[] {  4,  4,  4,  8,  4,  4,  4 },
+        /* Ciprofloxacin  */ new[] {  4,  4,  4,  8,  4,  0,  4 },   // CRAB 4 -> 0 (validator 8 Des 2026)
         /* Levofloksasin  */ new[] {  4,  4,  4, 16, 12,  4, 12 },
         /* Cotrimoxazole  */ new[] {  8,  0,  4,  0,  0,  4,  0 },
         /* Meropenem      */ new[] { 20,  8,  0,  0, 20,  0,  0 },

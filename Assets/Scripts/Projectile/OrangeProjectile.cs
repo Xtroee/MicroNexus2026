@@ -10,12 +10,12 @@ public class OrangeProjectile : MonoBehaviour
     // =========================
     [Header("Damage Bacteria")]
     private int damagePurple = 20;
-    private int damageRed = 8;
+    private int damageRed = 16;     // validator 8 Des 2026: 8 -> 16 (poten)
     private int damageYellow = 8;
     private int damagePink = 12;
-    private int damageOrange = 8;
+    private int damageOrange = 0;   // validator 8 Des 2026: 8 -> 0 (resisten)
     private int damageGreen = 12;
-    private int damageBlue = 8;
+    private int damageBlue = 16;    // validator 8 Des 2026: 8 -> 16 (poten)
 
     // =========================
     // 🧬 DAMAGE VIRUS

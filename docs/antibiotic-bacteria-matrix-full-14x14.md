@@ -1,5 +1,7 @@
 # Antibiotic × Bacteria — Referensi Lengkap 14×14
 
+> **Update 22 Des 2026:** enam koreksi validator ahli (8 Des 2026) diterapkan di game dan di tabel ini (tanda \*): Amoxicillin–M. cat 4→0, Ciprofloxacin–M. cat 4→16, Levofloksasin–M. cat 8→16, Levofloksasin–H. inf 8→16, Levofloksasin–MRSA 8→0, Ciprofloxacin–CRAB 4→0. Belum diterapkan (menunggu konfirmasi): Amoxicillin–MSSA (16, usul 0 atau 4) dan sel C. trachomatis (Cipro/Levo).
+
 Sumber: `MATERI GAME-1.pdf` (matriks 7×7 asli, profil dasar) + `MATERI GAME-2.pdf` (profil antibiotik/bakteri format
 lengkap: Class/Indications/Target Bacteria/ADR/Link untuk antibiotik; Brief characteristics/Habitat/Major
 diseases/Effective antibiotics untuk bakteri) + roadmap 7 pasangan baru dari `antibiotic-bacteria-matrix-v2.md`
@@ -18,12 +20,12 @@ diseases/Effective antibiotics untuk bakteri) + roadmap 7 pasangan baru dari `an
 
 | Antibiotik \ Bakteri | S. pneu (G+) | MSSA (G+) | MRSA (G+) | M. cat (G−) | H. inf (G−) | E. coli (G−) | P. aer (G−) | K. pneu ESBL (G−) | N. gono (G−) | VRE (G+) | H. pylori (G−) | S. pyogenes (G+) | CRAB (G−) | C. trachomatis |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Amoxicillin | 20 | 16 | 0 | 4 | 8 | 4 | 0 | 0 | 4 | 0 | 12 | 20 | 0 | 8 |
+| Amoxicillin | 20 | 16 | 0 | 0\* | 8 | 4 | 0 | 0 | 4 | 0 | 12 | 20 | 0 | 8 |
 | Cefixime | 4 | 4 | 0 | 12 | 16 | 20 | 0 | 4 | 12 | 0 | 0 | 12 | 0 | 0 |
 | Vancomisin | 20 | 20 | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 20 | 0 | 0 |
 | Azitromisin | 16 | 12 | 0 | 12 | 8 | 0 | 0 | 4 | 8 | 0 | 4 | 12 | 0 | 16 |
-| Ciprofloxacin | 4 | 4 | 0 | 4 | 12 | 20 | 20 | 4 | 4 | 4 | 8 | 4 | 4 | 4 |
-| Levofloksasin | 20 | 8 | 8 | 8 | 8 | 12 | 12 | 4 | 4 | 4 | 16 | 12 | 4 | 12 |
+| Ciprofloxacin | 4 | 4 | 0 | 16\* | 12 | 20 | 20 | 4 | 4 | 4 | 8 | 4 | 0\* | 4 |
+| Levofloksasin | 20 | 8 | 0\* | 16\* | 16\* | 12 | 12 | 4 | 4 | 4 | 16 | 12 | 4 | 12 |
 | Cotrimoxazole | 8 | 12 | 12 | 8 | 8 | 16 | 0 | 8 | 0 | 4 | 0 | 0 | 4 | 0 |
 | **Meropenem** | 12 | 16 | 0 | 16 | 20 | 20 | 20 | 20 | 8 | 0 | 0 | 20 | 0 | 0 |
 | **Ceftriaxone** | 20 | 12 | 0 | 16 | 20 | 20 | 0 | 4 | 20 | 0 | 0 | 20 | 0 | 0 |

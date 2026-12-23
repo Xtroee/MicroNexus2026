@@ -744,7 +744,7 @@ public static class MicroNexusUIKit
             RectTransform wr = (RectTransform)win;
             wr.localScale = Vector3.one;
             wr.sizeDelta = new Vector2(300f, 170f);
-            MakePanel(win.GetComponent<Image>(), new Color(0.05f, 0.07f, 0.18f, 0.97f), Amber, 14f, true);
+            MakePanel(win.GetComponent<Image>(), new Color(0.05f, 0.07f, 0.18f, 1f), Amber, 14f, true);
             AddLabel(win, "KAMU MENANG!", new Vector2(0f, 38f), new Vector2(280f, 26f), 17f, Amber);
             PlaceButton(win.Find("Button Win Next Level"), new Vector2(76f, -42f), new Vector2(132f, 32f), Mint, "LEVEL BERIKUTNYA");
             PlaceButton(win.Find("Button Pause Level Selection"), new Vector2(-76f, -42f), new Vector2(132f, 32f), Teal, "PILIH LEVEL");

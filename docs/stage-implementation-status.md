@@ -1,5 +1,8 @@
 # Status Implementasi Stage 7-13 (roster baru)
 
+> **Update 22 Des 2026:** bakteri final sudah dipasang di spawner level 7–12 (satu bakteri placeholder diganti per level): L7 E. coli + Klebsiella ESBL, L8 N. gonorrhoeae + H. influenzae, L9 S. pneumoniae + VRE, L10 H. influenzae + H. pylori, L11 S. pyogenes + S. aureus, L12 CRAB + MRSA. Doxycycline/C. trachomatis tetap hanya di Endless. Ikon kartu Merope di Level 7 (scale 1.7) dinormalkan ke 1.
+
+
 Semua stage di bawah ini **placeholder** — karakter & bakteri yang kepake sekarang adalah PINJAMAN dari roster
 lama (7 antibiotik/bakteri yang udah ada implementasi gameplay-nya), bukan karakter final. Karakter/bakteri
 final BELUM bisa dipakai karena belum punya implementasi gameplay (`Capsule`/`BasicShooter`/`Projectile` script

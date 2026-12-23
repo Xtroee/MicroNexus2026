@@ -10,7 +10,7 @@ public class GreenProjectile : MonoBehaviour
     // =========================
     [Header("Damage Bacteria")]
     private int damagePurple = 4;
-    private int damageRed = 4;
+    private int damageRed = 16;  // validator 8 Des 2026: 4 -> 16 (poten)
     private int damageYellow = 4;
     private int damagePink = 20;
     private int damageOrange = 0;

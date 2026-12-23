@@ -386,6 +386,13 @@ public class WaveManager : MonoBehaviour
         foreach (var go in disableOnWin)
             if (go != null) go.SetActive(false);
 
+        // The per-scene disableOnWin lists still point at the old cards (now null) and miss the
+        // cards swapped in later, so hide every antibiotic card and the Tarik Obat tool directly.
+        foreach (var card in FindObjectsByType<CapsuleSlot>(FindObjectsSortMode.None))
+            card.gameObject.SetActive(false);
+        foreach (var tool in FindObjectsByType<MilkBucketTool>(FindObjectsSortMode.None))
+            tool.gameObject.SetActive(false);
+
         // Was declared and subscribed to (AtomSpawner.StopSpawning) but never actually
         // fired, so atom spawning never stopped when a level was won.
         OnLevelComplete?.Invoke();
